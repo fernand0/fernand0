@@ -14,9 +14,9 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-11-28
-* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-11-27
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-11-27
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-11-29
+* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-11-28
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-11-28
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-11-17
 * [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-11-16
 * [scripts](https://github.com/fernand0/scripts),  Programitas cortos que utilizo para teclear menos en la terminal. - 2026-11-09
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [Lo que aprendí cuando dije que cambiar la contraseña cada 90 días no sirve](https://carrero.es/cambiar-contrasena-90-dias-no-protege/) - 2026-11-28
-* [III JORNADAS: - "ARAGÓN: LA AUTONOMÍA EN LA ERA DIGITAL" (SESIÓN DE 25 DE NOVIEMBRE DE 2026) | Fundacion Manuel Gimenez Abad](https://www.fundacionmgimenezabad.es/actividades/iii-jornadas-aragon-la-autonomia-en-la-era-digital-sesion-de-25-de-noviembre-de-2026) - 2026-11-28
-* [Lámparas](https://www.flickr.com/photos/fernand0/55651147434/) - 2026-11-28
-* [Libro. La tercera guerra mundial](https://fotografiasenmovimiento.wordpress.com/2026/11/28/libro-la-tercera-guerra-mundial/) - 2026-11-28
-* [Microsoft Azure flaw exploited to steal customers' API credentials](https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/) - 2026-11-28
+* [Hacks, AI and conspiracy theories: why are we having so many outages?](https://www.theguardian.com/technology/2026/nov/22/hacks-ai-internet-outages-airlines-banks-microsoft-apple) - 2026-11-29
+* [Signal is Serious About Protecting Your Privacy](https://signal.org/blog/protecting-your-privacy/) - 2026-11-29
+* [Apple outage: iPhone apps suffer disruption days after major Microsoft issues](https://www.theguardian.com/technology/2026/nov/17/gmail-apple-outage-major-disruption) - 2026-11-29
+* [@pheras.bsky.social on Bluesky](https://bsky.app/profile/pheras.bsky.social/post/3n2nkc67v6k2n) - 2026-11-29
+* [The multiplier effect: How authoring tools can transform web accessibility](https://www.w3.org/blog/2026/the-multiplier-effect-how-authoring-tools-can-transform-web-accessibility/) - 2026-11-29
 <!-- mastodon ends -->
 
 ---
