@@ -14,9 +14,9 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-11-29
-* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-11-28
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-11-28
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-11-30
+* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-11-29
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-11-29
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-11-17
 * [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-11-16
 * [scripts](https://github.com/fernand0/scripts),  Programitas cortos que utilizo para teclear menos en la terminal. - 2026-11-09
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [Hacks, AI and conspiracy theories: why are we having so many outages?](https://www.theguardian.com/technology/2026/nov/22/hacks-ai-internet-outages-airlines-banks-microsoft-apple) - 2026-11-29
-* [Signal is Serious About Protecting Your Privacy](https://signal.org/blog/protecting-your-privacy/) - 2026-11-29
-* [Apple outage: iPhone apps suffer disruption days after major Microsoft issues](https://www.theguardian.com/technology/2026/nov/17/gmail-apple-outage-major-disruption) - 2026-11-29
-* [@pheras.bsky.social on Bluesky](https://bsky.app/profile/pheras.bsky.social/post/3n2nkc67v6k2n) - 2026-11-29
-* [The multiplier effect: How authoring tools can transform web accessibility](https://www.w3.org/blog/2026/the-multiplier-effect-how-authoring-tools-can-transform-web-accessibility/) - 2026-11-29
+* [Vista edificios lateral izquierda de la Plaza de San Francisco](https://www.flickr.com/photos/fernand0/55679777954/) - 2026-11-30
+* [If a Tesla has cameras and AI why doesn't it make a highlights photo album after every drive? - Philip Greenspun’s Weblog](https://philip.greenspun.com/blog/2026/11/08/if-a-tesla-has-cameras-and-ai-why-doesnt-it-make-a-highlights-photo-album-after-every-drive/) - 2026-11-30
+* [No es la de ayer nuestra sino la del otro día en EEUU.](Jejeje) - 2026-11-30
+* [How is your personal world going to change as a result of yesterday's election? - Philip Greenspun’s Weblog](https://philip.greenspun.com/blog/2026/11/04/how-is-your-personal-world-going-to-change-as-a-result-of-yesterdays-election/) - 2026-11-30
+* [Update on a security incident involving 1Password’s backend systems. | 1Password](https://1password.com/blog/update-on-nov-2026-security-incident) - 2026-11-30
 <!-- mastodon ends -->
 
 ---
