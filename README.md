@@ -14,16 +14,16 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-11-30
-* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-11-29
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-11-29
+* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-01
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-01
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-11-30
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-11-17
 * [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-11-16
 * [scripts](https://github.com/fernand0/scripts),  Programitas cortos que utilizo para teclear menos en la terminal. - 2026-11-09
 * [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-11-06
 * [another-note-taking-app](https://github.com/fernand0/another-note-taking-app),  Another note taking app - 2026-10-26
-* [manage-imap](https://github.com/fernand0/manage-imap),  A script for managing imap folders - 2026-09-10
 * [err-notes](https://github.com/fernand0/err-notes),  A plugin to use another-note-taking-app from errbot - 2026-08-12
+* [packaging.python.org](https://github.com/fernand0/packaging.python.org),  Python Packaging User Guide - 2023-12-23
 
 ## repositoriesContributedTo
 
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [Vista edificios lateral izquierda de la Plaza de San Francisco](https://www.flickr.com/photos/fernand0/55679777954/) - 2026-11-30
-* [If a Tesla has cameras and AI why doesn't it make a highlights photo album after every drive? - Philip Greenspun’s Weblog](https://philip.greenspun.com/blog/2026/11/08/if-a-tesla-has-cameras-and-ai-why-doesnt-it-make-a-highlights-photo-album-after-every-drive/) - 2026-11-30
-* [No es la de ayer nuestra sino la del otro día en EEUU.](Jejeje) - 2026-11-30
-* [How is your personal world going to change as a result of yesterday's election? - Philip Greenspun’s Weblog](https://philip.greenspun.com/blog/2026/11/04/how-is-your-personal-world-going-to-change-as-a-result-of-yesterdays-election/) - 2026-11-30
-* [Update on a security incident involving 1Password’s backend systems. | 1Password](https://1password.com/blog/update-on-nov-2026-security-incident) - 2026-11-30
+* [Iraq Lists Saddam Hussein's Boeing 747SP for Sale at $900,000](https://aeroxplorer.com/articles/iraq-lists-saddam-husseins-boeing-747sp-for-sale-at-900000.php) - 2026-12-01
+* [Calle Pedro Cerbuna y Colegio Cardenal Xavierre (parcial)](https://www.flickr.com/photos/fernand0/55679615621/) - 2026-12-01
+* [La Universidad de Zaragoza conmemora este próximo miércoles el 25 aniversario del programa Ramón y Cajal con una apuesta por la investigación interdisciplinar](https://www.unizar.es/actualidad/vernoticia_ng.php?id=100450) - 2026-12-01
+* [Convertir una tele antigua en smart: qué aparato elegir hoy, qué tiene que tener tu televisor y cuándo no compensa](https://wwwhatsnew.com/2026/11/26/convertir-tele-antigua-smart-google-tv-streamer-fire-tv-apple-tv-xiaomi/) - 2026-12-01
+* [Lessons Learned From 'AdFection' and What To Do Next](https://www.eff.org/deeplinks/2026/10/lessons-learned-adfection) - 2026-12-01
 <!-- mastodon ends -->
 
 ---
