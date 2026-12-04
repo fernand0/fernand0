@@ -14,13 +14,13 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-02
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-02
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-01
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-04
+* [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-12-03
+* [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-03
+* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-03
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-03
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-11-17
-* [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-11-16
 * [scripts](https://github.com/fernand0/scripts),  Programitas cortos que utilizo para teclear menos en la terminal. - 2026-11-09
-* [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-11-06
 * [another-note-taking-app](https://github.com/fernand0/another-note-taking-app),  Another note taking app - 2026-10-26
 * [err-notes](https://github.com/fernand0/err-notes),  A plugin to use another-note-taking-app from errbot - 2026-08-12
 * [packaging.python.org](https://github.com/fernand0/packaging.python.org),  Python Packaging User Guide - 2023-12-23
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [A Detailed Breakdown Of The 2021 Texas Power Crisis](https://hackaday.com/2026/11/27/a-detailed-breakdown-of-the-2021-texas-power-crisis/) - 2026-12-03
-* [Limpieza](https://asavecesunafoto.wordpress.com/2026/12/02/limpieza-4/) - 2026-12-02
-* [En la mesa.Pilar Biel Ibáñez Luis Agustín Hernández Cristina Marco de PradoAna Asión SuñerPresenta Concha](Lomba.) - 2026-12-02
-* [Hoy aquí. Jornadas europeas del patrimonio. Patrimonio industrial](reinventado.) - 2026-12-02
-* [Estáis diciendo lo de la jota y no estáis nombrando el baclava que, oye, no se veía por aquí, pero está bien](rico.) - 2026-12-02
+* [Serial: The Port That Won’t Die](https://hackaday.com/2026/11/18/serial-the-port-that-wont-die/) - 2026-12-04
+* [Part I: Playfield & Action | How Electromechanical Pinball Works](https://how-old-pinball-machines-work.mattmakai.com/) - 2026-12-03
+* [Sellos. Ciencia. Eclipse solar total, España 12 de agosto 2026.](https://asavecesunafoto.wordpress.com/2026/12/03/sellos-ciencia-eclipse-solar-total-espana-12-de-agosto-2026/) - 2026-12-03
+* [TCP/IP over the air with LinHT - M17 Project](https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/) - 2026-12-03
+* [La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas | AEPD](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa) - 2026-12-03
 <!-- mastodon ends -->
 
 ---
