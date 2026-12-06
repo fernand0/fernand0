@@ -14,11 +14,11 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-05
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-06
+* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-05
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-05
 * [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-12-04
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-12-04
-* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-04
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-04
 * [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-03
 * [scripts](https://github.com/fernand0/scripts),  Programitas cortos que utilizo para teclear menos en la terminal. - 2026-11-09
 * [another-note-taking-app](https://github.com/fernand0/another-note-taking-app),  Another note taking app - 2026-10-26
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [Aragón pierde otro centro de datos: Capital Energy se retira de Épila y vende su conexión eléctrica a Blackstone](https://www.xataka.com/energia/capital-energy-abandona-su-tercer-centro-datos-aragon-vende-150-mw-a-blackstone-para-su-proyecto-rhodes) - 2026-12-05
-* [WindFleet — The Global Wind-Assisted Propulsion Fleet](https://www.wind-fleet.app/) - 2026-12-05
-* [Pedagogía en ciberseguridad: sin ella no vamos a ninguna parte](https://dani.torresburriel.com/pedagogia-ciberseguridad-asignatura-pendiente/) - 2026-12-05
-* [Reading JSON at 277 GB/s in Python](https://lemire.me/blog/2026/11/14/reading-json-at-277-gb-s-in-python/) - 2026-12-05
-* [Pabellón de Geografía (vista entradas)](https://www.flickr.com/photos/fernand0/55678606827/) - 2026-12-05
+* [Jan van den Heuvel ( https://mathstodon.xyz/@Janvadehe )](https://mathstodon.xyz/@Janvadehe/117704723610256151) - 2026-12-06
+* [Ventanas y barandillas del Pabellón de Geografía](https://www.flickr.com/photos/fernand0/55679717593/) - 2026-12-06
+* [What it’s like to be told AI wrote your story | CNN](https://www.cnn.com/2026/11/29/africa/simbarashe-kundizeza-caine-prize-ai-controversy-cec) - 2026-12-06
+* [Alfonso Pascual es un joven ingeniero mecánico que ha diseñado una boquilla de trompeta personalizada.🎺 (Instagram)](https://www.instagram.com/reel/Da5vqAbIDDW/) - 2026-12-06
+* [Alfonso Pascual es un joven ingeniero mecánico que ha diseñado una boquilla de trompeta personalizada.🎺 (Instagram)](https://www.instagram.com/reel/Da5vqAbIDDW/) - 2026-12-06
 <!-- mastodon ends -->
 
 ---
