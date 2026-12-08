@@ -14,9 +14,9 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-07
-* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-06
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-06
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-08
+* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-07
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-07
 * [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-12-04
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-12-04
 * [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-03
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) - 2026-12-07
-* [OpenSSH: Post-Quantum Cryptography](https://www.openssh.org/pq.html) - 2026-12-07
-* [Placa Instituto de Geografía](https://www.flickr.com/photos/fernand0/55680023195/) - 2026-12-07
-* [El Gobierno establece criterios de sostenibilidad para los centros de datos](https://civio.es/el-boe-nuestro-de-cada-dia/2026/11/21/el-gobierno-establece-criterios-de-sostenibilidad-para-los-centros-de-datos/) - 2026-12-07
-* [Fundación CAI y la Universidad de Zaragoza celebran 40 años formando el talento investigador que hoy dirige la ciencia aragonesa](https://www.unizar.es/actualidad/vernoticia_ng.php?id=100529) - 2026-12-07
+* [About CRACI - Software Supply Chain Security Platform Team](https://craci.com/about) - 2026-12-08
+* [Vista lateral de una entrada a la Facultad de Filosofía y Letras](https://www.flickr.com/photos/fernand0/55679615791/) - 2026-12-08
+* [Review of Tangibles: How Software Turns Hardware into Platforms](https://harperquinnblog.wordpress.com/2026/08/25/review-of-tangibles-how-software-turns-hardware-into-platforms/) - 2026-12-08
+* [IoT Day - The IoTday April 9 is a Global Day to celebrate IoT as a baseline for decision making based on real time data](https://iotday.org/) - 2026-12-08
+* [Libro. Trescientos días de sol](https://fotografiasenmovimiento.wordpress.com/2026/12/08/libro-trescientos-dias-de-sol/) - 2026-12-08
 <!-- mastodon ends -->
 
 ---
