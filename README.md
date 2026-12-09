@@ -14,9 +14,9 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-08
-* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-07
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-07
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-09
+* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-08
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-08
 * [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-12-04
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-12-04
 * [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-03
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [About CRACI - Software Supply Chain Security Platform Team](https://craci.com/about) - 2026-12-08
-* [Vista lateral de una entrada a la Facultad de Filosofía y Letras](https://www.flickr.com/photos/fernand0/55679615791/) - 2026-12-08
-* [Review of Tangibles: How Software Turns Hardware into Platforms](https://harperquinnblog.wordpress.com/2026/08/25/review-of-tangibles-how-software-turns-hardware-into-platforms/) - 2026-12-08
-* [IoT Day - The IoTday April 9 is a Global Day to celebrate IoT as a baseline for decision making based on real time data](https://iotday.org/) - 2026-12-08
-* [Libro. Trescientos días de sol](https://fotografiasenmovimiento.wordpress.com/2026/12/08/libro-trescientos-dias-de-sol/) - 2026-12-08
+* [YouTube Recap 2026 suma un álbum de seis años y tarjetas de trivia interactivas](https://wwwhatsnew.com/2026/12/03/youtube-recap-2026-album-seis-anos-tarjetas-trivia/) - 2026-12-09
+* [Quad9 | A public and free DNS service for a better security and privacy](https://quad9.net/news/blog/au-revoir-france/) - 2026-12-09
+* [Lo nuevo y lo viejo](https://www.flickr.com/photos/fernand0/55679717703/) - 2026-12-09
+* [Privacy-focused DNS service Quad9 blocks France](https://www.heise.de/en/news/Privacy-focused-DNS-service-Quad9-blocks-France-11538428.html) - 2026-12-09
+* [How I almost found the eMudhra d=4 Private Key - Hanno's blog](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) - 2026-12-09
 <!-- mastodon ends -->
 
 ---
