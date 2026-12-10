@@ -14,11 +14,11 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-09
-* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-08
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-08
+* [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-12-10
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-10
+* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-09
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-09
 * [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-12-04
-* [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-12-04
 * [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-03
 * [scripts](https://github.com/fernand0/scripts),  Programitas cortos que utilizo para teclear menos en la terminal. - 2026-11-09
 * [another-note-taking-app](https://github.com/fernand0/another-note-taking-app),  Another note taking app - 2026-10-26
@@ -48,6 +48,8 @@
 
 ## [fernand0@GitHub (in Spanish)](https://fernand0.github.io)
 
+* [La gestión de secretos: algunas ideas para empezar](https://fernand0.github.io/gestion-secretos/) - 2026-12-10
+
 * [Las URL y cómo las usan para confundir a los usuarios](https://fernand0.github.io/urls-ofuscacion/) - 2026-11-17
 
 * [Canales laterales: el ratón como sustituto del micrófono para espiar](https://fernand0.github.io/espionaje-auditivo/) - 2026-11-09
@@ -56,9 +58,9 @@
 
 * [Una IA para generar un secuestro de información completo](https://fernand0.github.io/ransomware-ia/) - 2026-10-26
 
-* [¿Cuánto tiempo tu dominio será tuyo?](https://fernand0.github.io/la-ocupacion-de-dominios/) - 2026-10-19
-
 ## [Bitácora de fernand0 (in Spanish)](https://blog.elmundoesimperfecto.com)
+
+* [Las redes sociales, el agotamiento, las decisiones que tomamos y las que tendremos que tomar](https://blog.elmundoesimperfecto.com/2026/12/10/interacciones-gente/) - 2026-12-10
 
 * [La IA nos vuelve descuidados](https://blog.elmundoesimperfecto.com/2026/11/17/ia-descuidados/) - 2026-11-17
 
@@ -67,19 +69,17 @@
 * [En Buenos Días Aragón hablando del ciberataque a los frigoríficos](https://blog.elmundoesimperfecto.com/2026/11/04/en-buenos-dias-aragon-frigorificos/) - 2026-11-04
 
 * [En La Era de las Distros, hablando de las oficinas universitarias de software libre](https://blog.elmundoesimperfecto.com/2026/10/26/en-la-era-distros-oficinas-universitarias-software-libre/) - 2026-10-26
-
-* [Los desarrolladores, su trabajo y algunas ideas sobre el futuro](https://blog.elmundoesimperfecto.com/2026/10/19/ia-trabajo/) - 2026-10-19
 <!-- blog ends -->
 
 # Links published in my Mastodon and other social networks.
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [YouTube Recap 2026 suma un álbum de seis años y tarjetas de trivia interactivas](https://wwwhatsnew.com/2026/12/03/youtube-recap-2026-album-seis-anos-tarjetas-trivia/) - 2026-12-09
-* [Quad9 | A public and free DNS service for a better security and privacy](https://quad9.net/news/blog/au-revoir-france/) - 2026-12-09
-* [Lo nuevo y lo viejo](https://www.flickr.com/photos/fernand0/55679717703/) - 2026-12-09
-* [Privacy-focused DNS service Quad9 blocks France](https://www.heise.de/en/news/Privacy-focused-DNS-service-Quad9-blocks-France-11538428.html) - 2026-12-09
-* [How I almost found the eMudhra d=4 Private Key - Hanno's blog](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) - 2026-12-09
+* [LG's battery business resumes partial production after cyberattack | TechCrunch](https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/) - 2026-12-10
+* [Mi Wrapstodon 2026](https://mastodon.social/@fernand0/wrapstodon/2026/a709bd50007595c8) - 2026-12-10
+* ["Civilization advances by extending the number of important operations which we can perform without thinking of them." Alfred North Whitehead English mathematician and philosopher, from his 1911 book An Introduction to](Mathematics) - 2026-12-10
+* [Subiendo](https://www.flickr.com/photos/fernand0/55692919613/) - 2026-12-10
+* [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) - 2026-12-10
 <!-- mastodon ends -->
 
 ---
