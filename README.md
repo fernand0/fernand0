@@ -14,11 +14,11 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-11
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-11
+* [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-12
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-12
+* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-11
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-11
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-12-10
-* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-10
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-10
 * [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-12-04
 * [scripts](https://github.com/fernand0/scripts),  Programitas cortos que utilizo para teclear menos en la terminal. - 2026-11-09
 * [another-note-taking-app](https://github.com/fernand0/another-note-taking-app),  Another note taking app - 2026-10-26
@@ -27,8 +27,8 @@
 
 ## repositoriesContributedTo
 
+* [AB](https://github.com/simber72/AB),  No description - 2026-12-12
 * [FIM-EINA-repositorio-material](https://github.com/ricardojrdez/FIM-EINA-repositorio-material),  Repositorio de fuentes del material de la asignatura de "Fundamentos de Informática" (Grado en Ingeniería Mecánica, EINA) - 2026-07-08
-* [AB](https://github.com/simber72/AB),  No description - 2026-07-02
 <!-- recent_releases ends -->
 
 # On my blogs
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [Terapia.](https://asavecesunafoto.wordpress.com/2026/12/11/terapia/) - 2026-12-11
-* [Exclusive: Journalists notch 100 deals with AI protections](https://www.axios.com/2026/12/08/journalism-ai-protections-labor-unions) - 2026-12-11
-* [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) - 2026-12-11
-* [Java4Shell: What We Know Now and What Comes Next - Upwind](https://www.upwind.io/blog/java4shell-what-we-know-now-and-what-comes-next) - 2026-12-11
-* [How to Tell a Bad Month from a Lasting Change in Risk | eSecurity Planet](https://www.esecurityplanet.com/cybersecurity-threats/how-to-tell-a-bad-month-from-a-lasting-change-in-risk/) - 2026-12-11
+* [Search Smuggling: How Your AI Rigs Its Research to Prove Its Point | Dan Shapiro's Blog](https://www.danshapiro.com/blog/2026/12/search-smuggling/) - 2026-12-12
+* [Government immigration systems around the world exposed millions of people's passports and travel data | TechCrunch](https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/) - 2026-12-12
+* [En Logroño.](https://asavecesunafoto.wordpress.com/2026/12/12/en-logrono/) - 2026-12-12
+* [Vevo Is Ending Operations, but the Music Videos Will Remain](https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/) - 2026-12-12
+* [AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) - 2026-12-12
 <!-- mastodon ends -->
 
 ---
