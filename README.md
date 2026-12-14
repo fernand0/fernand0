@@ -14,10 +14,10 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-13
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-13
-* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-12
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-12
+* [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-14
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-14
+* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-13
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-13
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-12-10
 * [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-12-04
 * [scripts](https://github.com/fernand0/scripts),  Programitas cortos que utilizo para teclear menos en la terminal. - 2026-11-09
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [Australia calls for global response to wave of AI-fuelled hacks](https://www.odt.co.nz/news/world/australia-calls-for-global-response-to-wave-of-ai-fuelled-hacks-m79jgr43) - 2026-12-13
-* [Recuerdos de la feria.](https://asavecesunafoto.wordpress.com/2026/12/13/recuerdos-de-la-feria/) - 2026-12-13
-* [Europa podrá conectarse a los coches para ver quién accede remotamente y bloquear países o marcas de riesgo](https://bandaancha.eu/articulos/bruselas-prepara-interruptor-cortar-12022) - 2026-12-13
-* [Attention (Really) Is All You Need](https://nickalexander.org/attention-really-is-all-you-need.html) - 2026-12-13
-* [El Centro Criptológico Nacional publica la hoja de ruta de la transición a la criptografía postcuántica en España](https://www.ccn-cert.cni.es/es/seguridad-al-dia/actualidad-ccn/13212-el-centro-criptologico-nacional-publica-la-hoja-de-ruta-de-la-transicion-a-la-criptografia-postcuantica-en-espana.html) - 2026-12-13
+* [KLM Admits Oversight After Selling Moscow Tickets for Years Despite Russia Flight Halt](https://aeroxplorer.com/articles/klm-admits-oversight-after-selling-moscow-tickets-for-years-despite-russia-flight-halt.php) - 2026-12-14
+* [Obstinada.](https://asavecesunafoto.wordpress.com/2026/12/14/obstinada/) - 2026-12-14
+* [[PATCH] ath10: set 'hw_restart_disconnect' for qca6174 hw3.2 - Linus Torvalds](https://lore-kernel.gnuweeb.org/linux-wireless/gmail-patch-mxdgikns.j83zarqvktvr@linux-foundation.org/) - 2026-12-14
+* [Hackeados los sistemas de información de la Organización Nacional de Trasplantes](https://cadenaser.com/nacional/2026/12/11/hackeados-los-sistemas-de-la-organizacion-nacional-de-trasplantes-cadena-ser/) - 2026-12-14
+* [Rectificación de LaLiga](https://bandaancha.eu/articulos/rectificacion-laliga-12018) - 2026-12-14
 <!-- mastodon ends -->
 
 ---
