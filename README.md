@@ -14,10 +14,10 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-14
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-14
-* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-13
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-13
+* [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-15
+* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-15
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-15
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-14
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-12-10
 * [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-12-04
 * [scripts](https://github.com/fernand0/scripts),  Programitas cortos que utilizo para teclear menos en la terminal. - 2026-11-09
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [KLM Admits Oversight After Selling Moscow Tickets for Years Despite Russia Flight Halt](https://aeroxplorer.com/articles/klm-admits-oversight-after-selling-moscow-tickets-for-years-despite-russia-flight-halt.php) - 2026-12-14
-* [Obstinada.](https://asavecesunafoto.wordpress.com/2026/12/14/obstinada/) - 2026-12-14
-* [[PATCH] ath10: set 'hw_restart_disconnect' for qca6174 hw3.2 - Linus Torvalds](https://lore-kernel.gnuweeb.org/linux-wireless/gmail-patch-mxdgikns.j83zarqvktvr@linux-foundation.org/) - 2026-12-14
-* [Hackeados los sistemas de información de la Organización Nacional de Trasplantes](https://cadenaser.com/nacional/2026/12/11/hackeados-los-sistemas-de-la-organizacion-nacional-de-trasplantes-cadena-ser/) - 2026-12-14
-* [Rectificación de LaLiga](https://bandaancha.eu/articulos/rectificacion-laliga-12018) - 2026-12-14
+* [UK-EU negotiations and home-fee status | Russell Group](https://www.russellgroup.ac.uk/policy/policy-briefings/uk-eu-negotiations-and-home-fee-status) - 2026-12-15
+* [Pepinillo del diablo](https://asavecesunafoto.wordpress.com/2026/12/15/pepinillo-del-diablo/) - 2026-12-15
+* [The “real cost” of the EU deal](https://elearningstuff.net/2026/12/04/the-real-cost-of-the-eu-deal/) - 2026-12-15
+* [AI Tutors: Do we still need teachers?](http://donaldclarkplanb.blogspot.com/2026/11/ai-tutors-do-we-still-need-teachers.html) - 2026-12-15
+* [Jaca pide a Google Maps que deje de desviar el tráfico del Pirineo por Navasa: está colapsando el pueblo](https://www.xataka.com/aplicaciones/jaca-pide-a-google-maps-que-deje-desviar-trafico-pirineo-navasa-esta-colapsando-pueblo) - 2026-12-15
 <!-- mastodon ends -->
 
 ---
