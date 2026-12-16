@@ -14,10 +14,10 @@
 <!-- recent_releases starts -->
 ## repositories
 
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-16
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-16
 * [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-15
 * [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-15
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-15
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-14
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-12-10
 * [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-12-04
 * [scripts](https://github.com/fernand0/scripts),  Programitas cortos que utilizo para teclear menos en la terminal. - 2026-11-09
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [UK-EU negotiations and home-fee status | Russell Group](https://www.russellgroup.ac.uk/policy/policy-briefings/uk-eu-negotiations-and-home-fee-status) - 2026-12-15
-* [Pepinillo del diablo](https://asavecesunafoto.wordpress.com/2026/12/15/pepinillo-del-diablo/) - 2026-12-15
-* [The “real cost” of the EU deal](https://elearningstuff.net/2026/12/04/the-real-cost-of-the-eu-deal/) - 2026-12-15
-* [AI Tutors: Do we still need teachers?](http://donaldclarkplanb.blogspot.com/2026/11/ai-tutors-do-we-still-need-teachers.html) - 2026-12-15
-* [Jaca pide a Google Maps que deje de desviar el tráfico del Pirineo por Navasa: está colapsando el pueblo](https://www.xataka.com/aplicaciones/jaca-pide-a-google-maps-que-deje-desviar-trafico-pirineo-navasa-esta-colapsando-pueblo) - 2026-12-15
+* [Dedicember suss suspect device](https://cogdogblog.com/2026/12/dedicember-suss-suspect-device/) - 2026-12-16
+* [Credit Mills and Grade Inflation: Would a University Admissions Test Break the Cycle?](https://educhatter.wordpress.com/2026/12/10/credit-mills-and-grade-inflation-would-a-university-admissions-test-break-the-cycle/) - 2026-12-16
+* [What are OnlyFans creators really selling?](https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling) - 2026-12-16
+* [Puente del Terce Milenio](https://www.flickr.com/photos/fernand0/55692919773/) - 2026-12-16
+* [What becomes valuable when intelligence is cheap?](https://torment-nexus.mathewingram.com/what-becomes-valuable-when-intelligence-is-cheap/) - 2026-12-16
 <!-- mastodon ends -->
 
 ---
