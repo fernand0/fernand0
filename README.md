@@ -14,10 +14,10 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-16
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-17
+* [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-16
+* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-16
 * [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-16
-* [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-15
-* [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-15
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-12-10
 * [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-12-04
 * [scripts](https://github.com/fernand0/scripts),  Programitas cortos que utilizo para teclear menos en la terminal. - 2026-11-09
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [Dedicember suss suspect device](https://cogdogblog.com/2026/12/dedicember-suss-suspect-device/) - 2026-12-16
-* [Credit Mills and Grade Inflation: Would a University Admissions Test Break the Cycle?](https://educhatter.wordpress.com/2026/12/10/credit-mills-and-grade-inflation-would-a-university-admissions-test-break-the-cycle/) - 2026-12-16
-* [What are OnlyFans creators really selling?](https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling) - 2026-12-16
-* [Puente del Terce Milenio](https://www.flickr.com/photos/fernand0/55692919773/) - 2026-12-16
-* [What becomes valuable when intelligence is cheap?](https://torment-nexus.mathewingram.com/what-becomes-valuable-when-intelligence-is-cheap/) - 2026-12-16
+* [AI is writing the equivalent of the public internet every 15 days: Comparing the volumes of LLM output and human-authored text](https://www.sid.ai/research/llm-output-vs-human-text) - 2026-12-17
+* [Generative AI uses more energy on non-English text](https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/) - 2026-12-17
+* [How EFF and Certbot Are Working to Protect Websites](https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites) - 2026-12-17
+* [El Tribunal Constitucional inadmite el recurso de amparo de RootedCON sobre https://mastodon.social/tags/LaLigaGate sin entrar a valorar el fondo - RootedCON](https://rootedcon.com/blog/el-tribunal-constitucional-inadmite-el-recurso-de-amparo-de-rootedcon-sobre-laligagate-sin-entrar-a-valorar-el-fondo/) - 2026-12-16
+* [Cambio de color.](https://asavecesunafoto.wordpress.com/2026/12/16/cambio-de-color-3/) - 2026-12-16
 <!-- mastodon ends -->
 
 ---
