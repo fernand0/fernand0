@@ -14,10 +14,10 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-17
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-18
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-17
 * [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-16
 * [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-16
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-16
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-12-10
 * [manage-agenda](https://github.com/fernand0/manage-agenda),  A tool for adding entries on my Google Calendar from email messages - 2026-12-04
 * [scripts](https://github.com/fernand0/scripts),  Programitas cortos que utilizo para teclear menos en la terminal. - 2026-11-09
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [AI is writing the equivalent of the public internet every 15 days: Comparing the volumes of LLM output and human-authored text](https://www.sid.ai/research/llm-output-vs-human-text) - 2026-12-17
-* [Generative AI uses more energy on non-English text](https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/) - 2026-12-17
-* [How EFF and Certbot Are Working to Protect Websites](https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites) - 2026-12-17
-* [El Tribunal Constitucional inadmite el recurso de amparo de RootedCON sobre https://mastodon.social/tags/LaLigaGate sin entrar a valorar el fondo - RootedCON](https://rootedcon.com/blog/el-tribunal-constitucional-inadmite-el-recurso-de-amparo-de-rootedcon-sobre-laligagate-sin-entrar-a-valorar-el-fondo/) - 2026-12-16
-* [Cambio de color.](https://asavecesunafoto.wordpress.com/2026/12/16/cambio-de-color-3/) - 2026-12-16
+* [La UE da luz verde al euro digital y prepara el camino para su entrada en vigor](https://www.xataka.com/empresas-y-economia/ue-da-luz-verde-al-euro-digital-prepara-camino-para-su-entrada-vigor) - 2026-12-18
+* [Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html) - 2026-12-18
+* [‘There is freedom’: Why Asian women are leaving their husbands in their 50s and 60s | CNN](https://edition.cnn.com/2026/07/26/asia/asia-gray-divorces-longevity-women-intl-hnk-dst) - 2026-12-18
+* [Robo masivo de tarjetas en España: hasta 3 millones de clientes afectados tras comprar en el Black Friday](https://www.adslzone.net/noticias/seguridad/robo-tarjetas-redsys-black-friday/) - 2026-12-17
+* [Patio.](https://asavecesunafoto.wordpress.com/2026/12/17/patio/) - 2026-12-17
 <!-- mastodon ends -->
 
 ---
