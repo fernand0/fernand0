@@ -14,8 +14,8 @@
 <!-- recent_releases starts -->
 ## repositories
 
-* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-18
-* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-17
+* [botElectrico](https://github.com/fernand0/botElectrico),  Bot para ir mostrando si estamos en hora valle, punta, plana.... - 2026-12-19
+* [fernand0](https://github.com/fernand0/fernand0),  Autoupdating readme.  - 2026-12-18
 * [socialModules](https://github.com/fernand0/socialModules),  Several modules to write and read in several social netwoks and content sites. - 2026-12-16
 * [linkblog](https://github.com/fernand0/linkblog),  A vibe-coded linkblog based on social networks publications. - 2026-12-16
 * [fernand0.github.io](https://github.com/fernand0/fernand0.github.io),  A simple, elegant & full featured Jekyll theme. - 2026-12-10
@@ -75,11 +75,11 @@
 
 <!-- mastodon starts -->
 ## [Links published in my social networks](https://mastodon.social/@fernand0)
-* [La UE da luz verde al euro digital y prepara el camino para su entrada en vigor](https://www.xataka.com/empresas-y-economia/ue-da-luz-verde-al-euro-digital-prepara-camino-para-su-entrada-vigor) - 2026-12-18
-* [Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html) - 2026-12-18
-* [‘There is freedom’: Why Asian women are leaving their husbands in their 50s and 60s | CNN](https://edition.cnn.com/2026/07/26/asia/asia-gray-divorces-longevity-women-intl-hnk-dst) - 2026-12-18
-* [Robo masivo de tarjetas en España: hasta 3 millones de clientes afectados tras comprar en el Black Friday](https://www.adslzone.net/noticias/seguridad/robo-tarjetas-redsys-black-friday/) - 2026-12-17
-* [Patio.](https://asavecesunafoto.wordpress.com/2026/12/17/patio/) - 2026-12-17
+* [Hackean a LaLiga y le vacían la base de datos de los aficionados: tu correo, tu teléfono y tu nombre, en riesgo](https://www.adslzone.net/noticias/seguridad/hackean-laliga-robo-datos-aficionados/) - 2026-12-19
+* [Los Pirineos esconden mucha más agua de la que aparece en los mapas: acabamos de descubrir cuántos lagos y charcas hay](https://www.xataka.com/ecologia-y-naturaleza/pirineos-esconden-mucha-agua-que-aparece-mapas-acabamos-descubrir-cuantos-lagos-charcas-hay) - 2026-12-19
+* [Accès illégitime au système d'information de la direction générale du Trésor - Presse - Ministère des Finances](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/) - 2026-12-19
+* [Don’t Blame the Auditor: Why the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121) - 2026-12-18
+* [Half a million Ryanair passengers hit by 'third-party' data breach | LBC](https://www.lbc.co.uk/article/half-a-million-ryanair-passengers-affected-by-third-party-data-breach-5HjdpKk_2/) - 2026-12-18
 <!-- mastodon ends -->
 
 ---
